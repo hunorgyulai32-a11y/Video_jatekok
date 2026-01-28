@@ -51,9 +51,11 @@ p{
 }
 .jatek{
     background-color: gray;
+    padding: 10px;
 }
 .sotet_jatek{
     background-color: rgb(50, 48, 48);
+    padding: 10px;
 }
 .menu{
     display: grid;
@@ -65,12 +67,14 @@ p{
     width: 100%;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-    gap: 10px;
     margin: auto;
     max-width: 1000px;
 }
 @media screen and (max-width: 600px){
     .tartalom{
+        grid-template-columns: 1fr;
+    }
+    .menu{
         grid-template-columns: 1fr;
     }
 }
