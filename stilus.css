@@ -59,9 +59,11 @@ p{
 }
 .menu{
     display: grid;
-    grid-template-columns: 150px 150px 150px 1fr;
-    gap: 10px;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 100px;
     background-color: lightgray;
+    padding-left: 20px;
+    padding-right: 20px;
 }
 .tartalom{
     width: 100%;
